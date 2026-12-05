@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Learning Companion – Teach, Don't Tell</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>AI Learning Companion</h1>
+  <p>Teach, Don't Tell. Explain your thinking and the tutor will guide you to the answer.</p>
+</header>
+<main class="layout">
+  <section class="panel lesson">
+    <h2>Binary Search</h2>
+    <div id="lesson"></div>
+    <h3>Practice problem</h3>
+    <div id="array" class="array" aria-label="Sorted array"></div>
+    <p class="target">Target: <strong id="target"></strong></p>
+    <p id="problem"></p>
+  </section>
+
+  <section class="panel chat">
+    <div class="status">
+      <div id="dots" class="dots" aria-label="Turns used"></div>
+      <span id="meta"></span>
+      <button id="newRun" class="ghost">Start New Run</button>
+    </div>
+    <div id="log" class="log" aria-live="polite"></div>
+    <div id="final" class="final" hidden></div>
+    <div class="composer">
+      <textarea id="input" rows="3" maxlength="1000" placeholder="Explain how you would find 31, step by step..."></textarea>
+      <div class="actions">
+        <button id="clarify" class="ghost">Ask one clarification</button>
+        <button id="solution" class="ghost">Show Solution</button>
+        <button id="send" class="primary">Send answer</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
